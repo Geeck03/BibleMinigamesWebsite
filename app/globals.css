@@ -27,12 +27,7 @@ body {
 }
 
 .site-panel {
-  background:
-    radial-gradient(circle at 25% 20%, rgba(255, 214, 142, 0.16), transparent 24%),
-    radial-gradient(circle at 78% 16%, rgba(255, 214, 142, 0.12), transparent 20%),
-    radial-gradient(circle at 55% 82%, rgba(0, 0, 0, 0.28), transparent 28%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 9px),
-    linear-gradient(45deg, rgba(0, 0, 0, 0.14) 0 1px, transparent 1px 11px),
-    linear-gradient(180deg, #8a4617 0%, #70340f 54%, #6b310e 100%);
-  background-blend-mode: soft-light, soft-light, multiply, overlay, multiply, normal;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
