@@ -102,4 +102,4 @@ Vercel auto-deploys.
 
 ## License
 
-Internal program. Not open source.
+Internal program. Not open source. Not open source.

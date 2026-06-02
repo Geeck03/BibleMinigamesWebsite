@@ -14,7 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="bg-[#271212] text-[#e8dbc3] antialiased">
+      <body className="bg-[#1a0e0a] text-[#e8dbc3] antialiased">
         <PageViewTracker />
         {children}
       </body>
