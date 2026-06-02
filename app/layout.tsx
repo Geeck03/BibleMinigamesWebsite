@@ -3,8 +3,8 @@ import { PageViewTracker } from "@bil/launchpad/analytics/page-view-tracker";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "BIL app",
-  description: "A Bible Innovation Lab mini-product.",
+  title: "Minigames.bible",
+  description: "Christian developers creating Bible minigames and apps.",
 };
 
 export default function RootLayout({
@@ -14,7 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="bg-white text-zinc-900 antialiased">
+      <body className="bg-[#271212] text-[#e8dbc3] antialiased">
         <PageViewTracker />
         {children}
       </body>

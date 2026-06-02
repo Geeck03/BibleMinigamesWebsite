@@ -1,31 +1,15 @@
-import { getDailyVerse } from "@bil/launchpad/bible";
+import { SiteShell } from "./site-shell";
 
-// Render per-request so the verse rotates daily without a rebuild.
-export const dynamic = "force-dynamic";
-
-export default async function Home() {
-  const passage = await getDailyVerse(new Date());
-
+export default function Home() {
   return (
-    <main className="mx-auto max-w-xl px-6 py-16">
-      <h1 className="text-2xl font-semibold">Hello from BIL Launchpad</h1>
-      <p className="mt-2 text-zinc-500">
-        This is the starting page. Edit{" "}
-        <code className="rounded bg-zinc-100 px-1 py-0.5 text-sm">
-          app/page.tsx
-        </code>{" "}
-        to build your product.
+    <SiteShell active="mission" title="Mission">
+      <p className="max-w-5xl font-serif text-2xl font-bold leading-relaxed text-[#e8dbc3] sm:text-3xl">
+        We are a group of Christian developers creating apps to help people grow
+        closer to God&apos;s word so that they may experience the peace and the
+        hope that we have found in Christ! We are actively looking for feedback
+        and ideas. This is a place for those who are Christians or curious to
+        join us on our journey as we try to create apps to make a difference!
       </p>
-
-      <section className="mt-12">
-        <p className="text-sm uppercase tracking-wide text-zinc-500">
-          Today&apos;s verse
-        </p>
-        <blockquote className="mt-3 text-lg leading-relaxed text-zinc-900">
-          {passage.content}
-        </blockquote>
-        <p className="mt-3 text-sm text-zinc-500">— {passage.reference}</p>
-      </section>
-    </main>
+    </SiteShell>
   );
 }
