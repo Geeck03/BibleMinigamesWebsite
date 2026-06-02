@@ -23,7 +23,7 @@
   "packages": {
     "@alloc/quick-lru": ["@alloc/quick-lru@5.2.0", "", {}, "sha512-UrcABB+4bUrFABwbluTIBErXwvbsU/V7TZWfmbgJfbkwiBuziS9gxdODUyuiecfdGQ85jglMW6juS3+z5TsKLw=="],
 
-    "@bil/launchpad": ["@bil/launchpad@github:Bible-Innovation-Lab/launchpad#1be7653", { "peerDependencies": { "next": ">=16.0.0", "react": ">=19.0.0", "react-dom": ">=19.0.0" } }, "Bible-Innovation-Lab-launchpad-1be7653", "sha512-Qtok2BJAf3hJTZlu9cl+rF127XW/qU4ngDXFfH89Im94a1yInr3XhdNWVZzSmrqVeLbd0wlnbnBP0P/YQ6hAWw=="],
+    "@bil/launchpad": ["@bil/launchpad@github:Bible-Innovation-Lab/launchpad#6ae4f16", { "peerDependencies": { "next": ">=16.0.0", "react": ">=19.0.0", "react-dom": ">=19.0.0" } }, "Bible-Innovation-Lab-launchpad-6ae4f16", "sha512-sk9KeHMIaA7mEskk6W4EaVF/aUG+FsjgaqmqVxD2CZ6EtOiiN9Pm2aICpruw8lMW1IVRmvEG4igJrNsRCLMTVQ=="],
 
     "@emnapi/runtime": ["@emnapi/runtime@1.10.0", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-ewvYlk86xUoGI0zQRNq/mC+16R1QeDlKQy21Ki3oSYXNgLb45GV1P6A0M+/s6nyCuNDqe5VpaY84BzXGwVbwFA=="],
 
