@@ -29,7 +29,7 @@ export function SiteShell({
 }: SiteShellProps) {
   return (
     <main
-      className="flex h-screen flex-col px-4 text-[#e8dbc3] sm:px-6 lg:px-10"
+      className="flex min-h-screen flex-col px-4 text-[#e8dbc3] sm:px-6 lg:px-10"
       style={{
         backgroundImage: `linear-gradient(rgba(20, 8, 8, 0.55), rgba(20, 8, 8, 0.55)), url(${pageBackground.src})`,
         backgroundSize: "cover",
@@ -51,7 +51,7 @@ export function SiteShell({
               href="/"
               className="font-brand text-3xl tracking-tight text-[#deccab] drop-shadow-[0_4px_4px_rgba(0,0,0,0.35)] sm:text-4xl"
             >
-              Minigames.bible
+              Scripture Software
             </Link>
 
             <div className="flex flex-wrap items-center gap-5 sm:gap-7">

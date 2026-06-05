@@ -7,7 +7,8 @@ export default function ContactPage() {
     <SiteShell active="contact" title="Contact">
       <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
         <p className="font-serif text-3xl font-bold leading-relaxed text-[#e8dbc3] sm:text-5xl">
-          Wanna help us give us feedback? You&apos;re in the right place!
+          Wanna try our projects as they are being developed and give us
+          feedback? You&apos;re in the right place!
         </p>
         <a
           href={DISCORD_URL}

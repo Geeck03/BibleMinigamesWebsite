@@ -3,7 +3,7 @@ import { PageViewTracker } from "@bil/launchpad/analytics/page-view-tracker";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Minigames.bible",
+  title: "Scripture Software",
   description: "Christian developers creating Bible minigames and apps.",
 };
 

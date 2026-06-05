@@ -33,7 +33,7 @@ seems platform-worthy.
 
 ## File-by-file map
 
-- `app/layout.tsx` — root layout. Plain Tailwind shell with
+- `app/layout.tsx` — root layout. Plain Tailwind shell with 
   `<PageViewTracker />` mounted once for auto page-view analytics.
 - `app/page.tsx` — home page placeholder showing today's verse. Replace
   with the product UI.
