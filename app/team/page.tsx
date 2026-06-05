@@ -13,11 +13,11 @@ type TeamMember = {
 
 const teamMembers: TeamMember[] = [
   { name: "Scott Bouma", role: "Lead Engineer", image: "/images/team/coffee.png"},
-  { name: "Keenan Clegg" },
-  { name: "Cody Tibbetts" },
-  { name: "Aramaea Sewell" },
+  { name: "Keenan Clegg", },
+  { name: "Cody Tibbetts", image: "/images/team/cody.png" },
+  { name: "Aramaea Sewell", image: "/images/team/ara.png" },
   { name: "Jake Scott" },
-  { name: "Felicity Zhang", role: "Marketing Manager"},
+  { name: "Felicity Zhang", role: "Marketing Manager", image: "/images/team/felicity.png"},
   { name: "Joseph Han", role: "Marketing Manager"},
 ];
 
